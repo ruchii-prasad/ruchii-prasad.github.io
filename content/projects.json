@@ -1,11 +1,19 @@
 {
   "items": [
     {
-      "title": "Protocol Emulator ASIC",
+      "title": "AURA - ASIC Emulator",
       "status": "In progress",
       "date": "2026 – present",
       "sub": "Jane Street open-source ASIC competition",
-      "desc": "Designing a programmable I/O core that emulates serial protocols (UART, SPI, I²C), inspired by RP2040 PIO and TI PRU architectures. Custom ISA in Verilog, prototyped on FPGA, targeting tape-out through Tiny Tapeout on IHP 130nm.",
+      "desc": "Architecting a custom programmable computing system featuring a custom instruction set architecture (ISA), execution engines, ALU, instruction decoder and memory subsystem using Verilog.
+
+Designing and integrating hardware communication controllers for UART, SPI and I²C, with FSM-based control logic.
+
+Developing automated RTL verification infrastructure using Icarus Verilog, Verilator, cocotb and pytest to validate module functionality and system-level integration.
+
+Investigating parallel execution, shared-memory architecture, memory arbitration and programmable timing mechanisms to evaluate architectural trade-offs.
+
+Targeting FPGA implementation on the Tang Nano 9K development board, with hardware-level validation using a logic analyzer.",
       "tags": [
         "Verilog",
         "RTL",
