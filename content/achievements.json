@@ -1,3 +1,21 @@
-{
-  "items": []
+
+  {
+  "items": [
+    {
+      "title": "PwC Aspiring Women Leaders Scholar",
+      "date": "2026",
+      "desc": "Selected through an online assessment and panel interviews with PwC India leaders and external experts."
+    },
+    {
+      "title": "Jane Street Monthly Puzzle: Solved \"Pressure Points\"",
+      "date": "November 2026",
+      "desc": "Named on the published leaderboard."
+    },
+    {
+      "title": "JEE Advanced",
+      "date": "2025",
+      "desc": "Qualified."
+    }
+  ]
 }
+
